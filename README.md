@@ -8,17 +8,17 @@ The skill covers Home Space windows, immersive apps for headsets and wired glass
 
 ## Install
 
-Both methods below follow the latest [release](https://github.com/zenflow/launch-android-xr/releases). To pin a version, use its tag, for example `zenflow/launch-android-xr#v0.1.0`. Before the first release, use `zenflow/launch-android-xr#main` for the [development copy](https://github.com/zenflow/launch-android-xr/tree/main/skills/launch-android-xr).
+Both methods below follow the latest [release](https://github.com/zenflow/launch-android-xr/releases/latest). To pin a version, use its tag, for example `zenflow/launch-android-xr#v0.1.0`.
 
 ### In an app project
 
 With Node.js and Git installed, run the [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-add) from the project root for Codex and GitHub Copilot in VS Code.
 
 ```sh
-npx skills add "zenflow/launch-android-xr#plugins" --project --agent codex github-copilot --copy --yes
+npx skills add "zenflow/launch-android-xr#stable" --project --agent codex github-copilot --copy --yes
 ```
 
-Commit `.agents/skills/launch-android-xr/` and `skills-lock.json` together. See the [project guide](https://github.com/zenflow/skills/blob/main/docs/project.md) for updates.
+Commit `.agents/skills/launch-android-xr/` and `skills-lock.json` together. See the [project guide](https://github.com/zenflow/skills/blob/main/docs/project.md#update-skills) for updates and migration from `#plugins`.
 
 ### In ChatGPT
 
