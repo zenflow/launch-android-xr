@@ -8,27 +8,23 @@ The skill covers Home Space windows, immersive apps for headsets and wired glass
 
 ## Install
 
+Both methods below follow the latest [release](https://github.com/zenflow/launch-android-xr/releases). To pin a version, use its tag, for example `zenflow/launch-android-xr#v0.1.0`. Before the first release, use `zenflow/launch-android-xr#main` for the [development copy](https://github.com/zenflow/launch-android-xr/tree/main/skills/launch-android-xr).
+
 ### In an app project
 
-From the project root, run the [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-add) with Node.js and Git installed.
+With Node.js and Git installed, run the [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-add) from the project root for Codex and GitHub Copilot in VS Code.
 
 ```sh
-npx skills add zenflow/launch-android-xr
+npx skills add "zenflow/launch-android-xr#plugins" --project --agent codex github-copilot --copy --yes
 ```
 
-Choose your agent and project scope if prompted. To install manually, copy the [launch-android-xr directory](skills/launch-android-xr) into your agent’s skills directory. It contains a single [SKILL.md](skills/launch-android-xr/SKILL.md) and needs no companion skills or scripts.
+Commit `.agents/skills/launch-android-xr/` and `skills-lock.json` together. See the [project guide](https://github.com/zenflow/skills/blob/main/docs/project.md) for updates.
+
+To install manually, copy the [skill directory](skills/launch-android-xr) from your chosen revision into your agent’s skills directory. Keep both [SKILL.md](skills/launch-android-xr/SKILL.md) and the [MIT licence](skills/launch-android-xr/LICENSE.txt). No other skills or scripts are required.
 
 ### In ChatGPT
 
-If your account supports [Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), paste this into a chat with GitHub access. The same prompt works for updates.
-
-```text
-Install or update my personal ChatGPT skill launch-android-xr from
-https://github.com/zenflow/launch-android-xr/tree/main/skills/launch-android-xr
-Use the current main branch. If already installed, update it in place
-only if the contents differ. Verify the installed skill against the
-source and report the commit you used.
-```
+If your account supports [Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), use the [install and update prompt](https://github.com/zenflow/skills/blob/main/docs/chatgpt.md) with `zenflow/launch-android-xr` as the only repository.
 
 ## Start with a release audit
 

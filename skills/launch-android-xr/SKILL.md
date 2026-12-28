@@ -1,5 +1,6 @@
 ---
 name: launch-android-xr
+license: MIT
 description: >-
   Launch a developed Android XR app or game on Google Play. Use for
   release audits, XR distribution and device eligibility, Play Console setup,
