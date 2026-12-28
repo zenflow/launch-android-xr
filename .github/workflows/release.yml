@@ -10,4 +10,4 @@ jobs:
   skill:
     permissions:
       contents: write
-    uses: zenflow/skills/.github/workflows/release.yml@b6840014c2e1a648335f91ee25d9fe66586fbfa0
+    uses: zenflow/skills/.github/workflows/release.yml@main

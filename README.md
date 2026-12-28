@@ -20,8 +20,6 @@ npx skills add "zenflow/launch-android-xr#plugins" --project --agent codex githu
 
 Commit `.agents/skills/launch-android-xr/` and `skills-lock.json` together. See the [project guide](https://github.com/zenflow/skills/blob/main/docs/project.md) for updates.
 
-To install manually, copy the [skill directory](skills/launch-android-xr) from your chosen revision into your agent’s skills directory. Keep both [SKILL.md](skills/launch-android-xr/SKILL.md) and the [MIT licence](skills/launch-android-xr/LICENSE.txt). No other skills or scripts are required.
-
 ### In ChatGPT
 
 If your account supports [Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), use the [install and update prompt](https://github.com/zenflow/skills/blob/main/docs/chatgpt.md) with `zenflow/launch-android-xr` as the only repository.
