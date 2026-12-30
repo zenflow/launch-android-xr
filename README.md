@@ -8,21 +8,9 @@ The skill covers Home Space windows, immersive apps for headsets and wired glass
 
 ## Install
 
-Both methods below follow the latest [release](https://github.com/zenflow/launch-android-xr/releases/latest). To pin a version, use its tag, for example `zenflow/launch-android-xr#v0.1.0`.
+> Use [Manage Skills](https://github.com/zenflow/manage-skills#install) to install `zenflow/launch-android-xr`.
 
-### In an app project
-
-With Node.js and Git installed, run the [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md#skills-add) from the project root for Codex and GitHub Copilot in VS Code.
-
-```sh
-npx skills add "zenflow/launch-android-xr#stable" --project --agent codex github-copilot --copy --yes
-```
-
-Commit `.agents/skills/launch-android-xr/` and `skills-lock.json` together. See the [project guide](https://github.com/zenflow/skills/blob/main/docs/project.md#update-skills) for updates and migration from `#plugins`.
-
-### In ChatGPT
-
-If your account supports [Skills](https://help.openai.com/en/articles/20001066-skills-in-chatgpt), use the [install and update prompt](https://github.com/zenflow/skills/blob/main/docs/chatgpt.md) with `zenflow/launch-android-xr` as the only repository.
+This is a standard [Agent Skills](https://agentskills.io/specification) package. You can also use the [Skills CLI](https://github.com/vercel-labs/skills) directly or upload the [skill ZIP](https://github.com/zenflow/launch-android-xr/releases/latest) to [ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt).
 
 ## Start with a release audit
 
